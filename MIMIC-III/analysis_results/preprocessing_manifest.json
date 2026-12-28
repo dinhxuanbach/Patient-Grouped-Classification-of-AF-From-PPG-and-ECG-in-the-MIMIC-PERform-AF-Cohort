@@ -1,0 +1,12 @@
+{
+  "epoch_seconds": 30,
+  "sampling_rate_hz": 125.0,
+  "filter": {
+    "type": "Butterworth bandpass",
+    "order": 4,
+    "low_hz": 0.5,
+    "high_hz": 8.0
+  },
+  "epochs": 1400,
+  "records": 35
+}

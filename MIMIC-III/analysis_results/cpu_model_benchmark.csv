@@ -1,0 +1,6 @@
+measurement,mean_ms,std_ms,model_size_kb,hardware_id,platform,python_version
+preprocessing_filter_detrend,1.9121699999764783,0.759784402269196,793.1318359375,"Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",Windows-11-10.0.26300-SP0,3.14.10
+feature_extraction,55.95273964284518,8.423636391141857,793.1318359375,"Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",Windows-11-10.0.26300-SP0,3.14.10
+preprocessing_plus_features,57.86490964282166,8.424287017545083,793.1318359375,"Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",Windows-11-10.0.26300-SP0,3.14.10
+random_forest_inference,53.40130399989903,4.794154971374611,793.1318359375,"Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",Windows-11-10.0.26300-SP0,3.14.10
+signal_processing_plus_inference,112.0562239998253,12.43018456514978,793.1318359375,"Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",Windows-11-10.0.26300-SP0,3.14.10

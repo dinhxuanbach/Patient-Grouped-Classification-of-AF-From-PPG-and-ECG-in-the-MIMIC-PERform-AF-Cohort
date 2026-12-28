@@ -1,0 +1,88 @@
+{
+  "source_cache": "preprocessed_signals.npz",
+  "epochs": 1400,
+  "feature_count": 20,
+  "features": [
+    {
+      "name": "mean",
+      "group": "Statistical"
+    },
+    {
+      "name": "std",
+      "group": "Statistical"
+    },
+    {
+      "name": "rms",
+      "group": "Statistical"
+    },
+    {
+      "name": "pp_peaks_count",
+      "group": "Pulse timing"
+    },
+    {
+      "name": "pp_interval_mean_s",
+      "group": "Pulse timing"
+    },
+    {
+      "name": "pp_interval_std_s",
+      "group": "Pulse timing"
+    },
+    {
+      "name": "sample_entropy",
+      "group": "Nonlinear"
+    },
+    {
+      "name": "ar_1",
+      "group": "Autoregressive"
+    },
+    {
+      "name": "ar_2",
+      "group": "Autoregressive"
+    },
+    {
+      "name": "ar_3",
+      "group": "Autoregressive"
+    },
+    {
+      "name": "ar_4",
+      "group": "Autoregressive"
+    },
+    {
+      "name": "env_mean",
+      "group": "Hilbert"
+    },
+    {
+      "name": "env_std",
+      "group": "Hilbert"
+    },
+    {
+      "name": "phase_sin_mean",
+      "group": "Hilbert"
+    },
+    {
+      "name": "phase_cos_mean",
+      "group": "Hilbert"
+    },
+    {
+      "name": "inst_freq_mean_hz",
+      "group": "Hilbert"
+    },
+    {
+      "name": "inst_freq_std_hz",
+      "group": "Hilbert"
+    },
+    {
+      "name": "peak_frequency_hz",
+      "group": "Frequency domain"
+    },
+    {
+      "name": "total_power",
+      "group": "Frequency domain"
+    },
+    {
+      "name": "spectral_entropy",
+      "group": "Frequency domain"
+    }
+  ],
+  "epoch_seconds": 30
+}

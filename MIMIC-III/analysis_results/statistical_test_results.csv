@@ -1,0 +1,81 @@
+feature,group,method,statistic,p_value,significant_at_0_05
+mean,Statistical,Mann-Whitney U,239748.0,0.6466148741315905,False
+mean,Statistical,Welch t-test,0.13113969465873013,0.8956881399296628,False
+mean,Statistical,Kruskal-Wallis,0.21025556411635393,0.6465671692059369,False
+mean,Statistical,One-way ANOVA,0.01818259291156521,0.8927555401630936,False
+std,Statistical,Mann-Whitney U,201828.0,4.018274595124276e-08,True
+std,Statistical,Welch t-test,-6.366922441261995,2.8050120233883507e-10,True
+std,Statistical,Kruskal-Wallis,30.141341429053682,4.0167653672749226e-08,True
+std,Statistical,One-way ANOVA,42.917485249242915,8.00403827935971e-11,True
+rms,Statistical,Mann-Whitney U,201828.0,4.018274595124276e-08,True
+rms,Statistical,Welch t-test,-6.366922441261995,2.8050120233883507e-10,True
+rms,Statistical,Kruskal-Wallis,30.141341429053682,4.0167653672749226e-08,True
+rms,Statistical,One-way ANOVA,42.917485249242915,8.00403827935971e-11,True
+pp_peaks_count,Pulse timing,Mann-Whitney U,295666.0,3.258909450847468e-12,True
+pp_peaks_count,Pulse timing,Welch t-test,7.788042095684801,1.3861168958149668e-14,True
+pp_peaks_count,Pulse timing,Kruskal-Wallis,48.52721310526982,3.2573728015022334e-12,True
+pp_peaks_count,Pulse timing,One-way ANOVA,61.81848376655328,7.474072226478035e-15,True
+pp_interval_mean_s,Pulse timing,Mann-Whitney U,190567.5,2.862204490980932e-12,True
+pp_interval_mean_s,Pulse timing,Welch t-test,-8.750012913753313,7.979282729783969e-18,True
+pp_interval_mean_s,Pulse timing,Kruskal-Wallis,48.78177959275042,2.8608522419688444e-12,True
+pp_interval_mean_s,Pulse timing,One-way ANOVA,81.62451366750656,5.329865830934224e-19,True
+pp_interval_std_s,Pulse timing,Mann-Whitney U,370138.0,1.1464160790121711e-63,True
+pp_interval_std_s,Pulse timing,Welch t-test,13.122707772880846,4.0724947217098865e-36,True
+pp_interval_std_s,Pulse timing,Kruskal-Wallis,283.7480268387817,1.1451310101340824e-63,True
+pp_interval_std_s,Pulse timing,One-way ANOVA,191.09333036415438,7.814460325012446e-41,True
+sample_entropy,Nonlinear,Mann-Whitney U,338973.0,5.262099639507615e-37,True
+sample_entropy,Nonlinear,Welch t-test,11.859056715547391,1.2877651042462518e-30,True
+sample_entropy,Nonlinear,Kruskal-Wallis,161.52350404668596,5.257637072914835e-37,True
+sample_entropy,Nonlinear,One-way ANOVA,149.5622341371086,9.531121216614045e-33,True
+ar_1,Autoregressive,Mann-Whitney U,243950.0,0.9207734176693895,False
+ar_1,Autoregressive,Welch t-test,-0.8980440726334045,0.3693253368408147,False
+ar_1,Autoregressive,Kruskal-Wallis,0.00990540121711092,0.9207207389342027,False
+ar_1,Autoregressive,One-way ANOVA,0.8155157378702867,0.3666501010026504,False
+ar_2,Autoregressive,Mann-Whitney U,243921.0,0.9238293716679639,False
+ar_2,Autoregressive,Welch t-test,1.072255349431938,0.2838041343262209,False
+ar_2,Autoregressive,Kruskal-Wallis,0.009154193197900895,0.9237766731515369,False
+ar_2,Autoregressive,One-way ANOVA,1.169896168369808,0.279609112922352,False
+ar_3,Autoregressive,Mann-Whitney U,237553.0,0.45367810025528044,False
+ar_3,Autoregressive,Welch t-test,-1.213445445780244,0.22518166242442486,False
+ar_3,Autoregressive,Kruskal-Wallis,0.561545718049274,0.45363811889814964,False
+ar_3,Autoregressive,One-way ANOVA,1.5027011546645341,0.22046266839120407,False
+ar_4,Autoregressive,Mann-Whitney U,258349.0,0.04440751096619616,True
+ar_4,Autoregressive,Welch t-test,1.2212997243759478,0.22219199577572962,False
+ar_4,Autoregressive,Kruskal-Wallis,4.041266359319707,0.04440049214852232,True
+ar_4,Autoregressive,One-way ANOVA,1.513483080603468,0.21881533663118766,False
+env_mean,Hilbert,Mann-Whitney U,199895.0,9.107835325870396e-09,True
+env_mean,Hilbert,Welch t-test,-6.9403287298052,6.712251430025622e-12,True
+env_mean,Hilbert,Kruskal-Wallis,33.02369239899144,9.104263716559557e-09,True
+env_mean,Hilbert,One-way ANOVA,51.3782830828106,1.2294581643583213e-12,True
+env_std,Hilbert,Mann-Whitney U,215536.0,0.00024162320583999165,True
+env_std,Hilbert,Welch t-test,-2.800221419665594,0.00518213074080661,True
+env_std,Hilbert,Kruskal-Wallis,13.476573875802387,0.00024156048138513326,True
+env_std,Hilbert,One-way ANOVA,7.974055355454235,0.004812571111500744,True
+phase_sin_mean,Hilbert,Mann-Whitney U,242284.5,0.9033571278588369,False
+phase_sin_mean,Hilbert,Welch t-test,-0.2623433300272917,0.7930999483410044,False
+phase_sin_mean,Hilbert,Kruskal-Wallis,0.014759316391504462,0.9033045767816704,False
+phase_sin_mean,Hilbert,One-way ANOVA,0.07090546059580728,0.7900622312579691,False
+phase_cos_mean,Hilbert,Mann-Whitney U,288255.0,2.2480783166698138e-09,True
+phase_cos_mean,Hilbert,Welch t-test,6.66019780937659,4.075948365986811e-11,True
+phase_cos_mean,Hilbert,Kruskal-Wallis,35.74666518158938,2.2471629791487513e-09,True
+phase_cos_mean,Hilbert,One-way ANOVA,45.6224976696736,2.097144808025892e-11,True
+inst_freq_mean_hz,Hilbert,Mann-Whitney U,307495.5,1.4381153334834783e-17,True
+inst_freq_mean_hz,Hilbert,Welch t-test,8.803746460461321,4.278885465358126e-18,True
+inst_freq_mean_hz,Hilbert,Kruskal-Wallis,72.79653388948833,1.437290547469404e-17,True
+inst_freq_mean_hz,Hilbert,One-way ANOVA,79.65848052678498,1.3653179153958663e-18,True
+inst_freq_std_hz,Hilbert,Mann-Whitney U,345840.0,3.029772529947982e-42,True
+inst_freq_std_hz,Hilbert,Welch t-test,8.34667987765534,1.9899386626062423e-16,True
+inst_freq_std_hz,Hilbert,Kruskal-Wallis,185.516623464443,3.027021101913782e-42,True
+inst_freq_std_hz,Hilbert,One-way ANOVA,73.32731280925204,2.8531148778667126e-17,True
+peak_frequency_hz,Frequency domain,Mann-Whitney U,274351.0,3.23568461206744e-05,True
+peak_frequency_hz,Frequency domain,Welch t-test,4.515108454154432,6.86312539057483e-06,True
+peak_frequency_hz,Frequency domain,Kruskal-Wallis,17.274647667138105,3.234740419011275e-05,True
+peak_frequency_hz,Frequency domain,One-way ANOVA,20.034214191761915,8.224675645671563e-06,True
+total_power,Frequency domain,Mann-Whitney U,202238.0,5.4600330945833734e-08,True
+total_power,Frequency domain,Welch t-test,-6.333547414471058,3.646365872330896e-10,True
+total_power,Frequency domain,Kruskal-Wallis,29.54689514538495,5.458001503034962e-08,True
+total_power,Frequency domain,One-way ANOVA,43.74657265147725,5.306769517480266e-11,True
+spectral_entropy,Frequency domain,Mann-Whitney U,452361.0,1.4812715888274503e-169,True
+spectral_entropy,Frequency domain,Welch t-test,45.023592599821654,9.554224272041824e-238,True
+spectral_entropy,Frequency domain,Kruskal-Wallis,770.3905795848359,1.4785426362419333e-169,True
+spectral_entropy,Frequency domain,One-way ANOVA,2224.7314278343397,2.3880600441976892e-291,True
